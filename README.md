@@ -20,3 +20,4 @@ Notes and tips:
 - Use opencv-contrib-python (contains cv2.face).
 - If the webcam doesn't open, try changing VideoCapture(0) to (1) or check permissions.
 - Tune THRESHOLD in attendance.py (try values between 50 and 100).
+- Check PPT for Project details and Outputs.
