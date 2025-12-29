@@ -58,11 +58,11 @@ A smart attendance management system that uses face recognition and computer vis
 
 ## 🧠 System Workflow
 
-1. Capture face images and create a dataset
-2. Train the face recognition model
-3. Start the live camera feed
-4. Detect and recognize faces in real time
-5. Automatically mark attendance
+1. Capture face images and create a dataset.
+2. Train the face recognition model.
+3. Start the live camera feed.
+4. Detect and recognize faces in real time.
+5. Automatically mark attendance.
 
 ## 🧮 Technologies Used
 
@@ -77,42 +77,42 @@ A smart attendance management system that uses face recognition and computer vis
 
 ## 🎨 Design Features
 
-- User Interface
-- Simple and intuitive web layout
-- Live camera display
-- Attendance record visualization
-- Performance
-- Real-time recognition
-- Optimized image processing
-- Lightweight and fast execution
+- User Interface.
+- Simple and intuitive web layout.
+- Live camera display.
+- Attendance record visualization.
+- Performance.
+- Real-time recognition.
+- Optimized image processing.
+- Lightweight and fast execution.
 
 ---
 
 ## 🧪 Testing & Validation
 
-- Accurate face recognition under different lighting
-- Unknown face detection
-- Duplicate attendance prevention
-- Camera error handling
+- Accurate face recognition under different lighting.
+- Unknown face detection.
+- Duplicate attendance prevention.
+- Camera error handling.
 
 ---
 
 ## 🌐 Applications
 
-- Colleges and universities
-- Schools and training institutes
-- Offices and organizations
-- Secure access control systems
+- Colleges and universities.
+- Schools and training institutes.
+- Offices and organizations.
+- Secure access control systems.
 
 ---
 
 ## 🔮 Future Enhancements
 
-- Cloud database integration
-- Mobile application support
-- Mask detection support
-- Multiple camera support
-- AI-based face recognition models
+- Cloud database integration.
+- Mobile application support.
+- Mask detection support.
+- Multiple camera support.
+- AI-based face recognition models.
 
 ---
 
