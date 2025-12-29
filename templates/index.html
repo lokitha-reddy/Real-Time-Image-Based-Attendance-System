@@ -1,0 +1,217 @@
+<!doctype html>
+<html>
+<head>
+  <title>Attendance - Live</title>
+  <style>
+    /* Base styles */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      line-height: 1.6;
+      color: #333;
+      background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+      min-height: 100vh;
+      padding: 20px;
+    }
+    
+    /* Container for content */
+    .container {
+      max-width: 800px;
+      margin: 0 auto;
+      background-color: white;
+      border-radius: 12px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+      overflow: hidden;
+    }
+    
+    /* Header styles */
+    header {
+      background: linear-gradient(90deg, #4b6cb7 0%, #182848 100%);
+      color: white;
+      padding: 30px 20px;
+      text-align: center;
+    }
+    
+    h1 {
+      font-size: 28px;
+      font-weight: 600;
+      margin-bottom: 10px;
+    }
+    
+    .subtitle {
+      font-size: 16px;
+      opacity: 0.9;
+    }
+    
+    /* Main content area */
+    main {
+      padding: 30px 20px;
+    }
+    
+    /* Video feed container - MODIFIED */
+    .video-container {
+      position: relative;
+      margin: 0 auto 30px; /* Center the container */
+      border-radius: 8px;
+      overflow: hidden;
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+      width: 70%; /* Reduced width */
+      max-width: 500px; /* Set a maximum width */
+    }
+    
+    .video-container img {
+      display: block;
+      width: 100%;
+      height: auto;
+      transition: transform 0.3s ease;
+    }
+    
+    .video-container:hover img {
+      transform: scale(1.01);
+    }
+    
+    /* Status indicator */
+    .status {
+      position: absolute;
+      top: 15px;
+      right: 15px;
+      background-color: #4CAF50;
+      color: white;
+      padding: 5px 12px;
+      border-radius: 20px;
+      font-size: 14px;
+      display: flex;
+      align-items: center;
+      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+    }
+    
+    .status::before {
+      content: "";
+      display: inline-block;
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background-color: white;
+      margin-right: 6px;
+      animation: pulse 1.5s infinite;
+    }
+    
+    @keyframes pulse {
+      0% { opacity: 1; }
+      50% { opacity: 0.5; }
+      100% { opacity: 1; }
+    }
+    
+    /* Download section */
+    .download-section {
+      text-align: center;
+      padding: 20px;
+      background-color: #f8f9fa;
+      border-radius: 8px;
+      border-left: 4px solid #4b6cb7;
+    }
+    
+    .download-btn {
+      display: inline-flex;
+      align-items: center;
+      background: linear-gradient(90deg, #4b6cb7 0%, #182848 100%);
+      color: white;
+      text-decoration: none;
+      padding: 12px 24px;
+      border-radius: 6px;
+      font-weight: 500;
+      transition: all 0.3s ease;
+      box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    }
+    
+    .download-btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+    }
+    
+    .download-btn:active {
+      transform: translateY(0);
+    }
+    
+    .download-btn::before {
+      content: "📥";
+      margin-right: 8px;
+      font-size: 18px;
+    }
+    
+    .download-info {
+      margin-top: 10px;
+      font-size: 14px;
+      color: #666;
+    }
+    
+    /* Footer */
+    footer {
+      text-align: center;
+      padding: 20px;
+      color: #666;
+      font-size: 14px;
+      border-top: 1px solid #eee;
+    }
+    
+    /* Responsive design */
+    @media (max-width: 768px) {
+      body {
+        padding: 10px;
+      }
+      
+      h1 {
+        font-size: 24px;
+      }
+      
+      .container {
+        border-radius: 8px;
+      }
+      
+      main {
+        padding: 20px 15px;
+      }
+      
+      /* Further reduce camera width on mobile */
+      .video-container {
+        width: 85%;
+      }
+    }
+    
+    @media (max-width: 480px) {
+      .video-container {
+        width: 95%;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Real-Time Attendance - Live Stream</h1>
+      <p class="subtitle">Monitoring attendance in real-time</p>
+    </header>
+    
+    <main>
+      <div class="video-container">
+        <img src="{{ url_for('video_feed') }}" alt="Live video feed" />
+        <div class="status">LIVE</div>
+      </div>
+      
+      <div class="download-section">
+        <a href="{{ url_for('download_latest') }}" class="download-btn">Download today's attendance CSV</a>
+        <p class="download-info">Contains all attendance records for today</p>
+      </div>
+    </main>
+    
+    <footer>
+      <p>Attendance System &copy; 2025</p>
+    </footer>
+  </div>
+</body>
+</html>
