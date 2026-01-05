@@ -122,7 +122,7 @@ For questions, issues, or contributions:
 1. Check existing documentation.
 2. Search for similar issues.
 3. Create detailed bug reports or feature requests.
-4. Contact me via email✉: nlokithareddy226@gmail.com.
+4. Contact us via email✉: nlokithareddy226@gmail.com, thiruveedhulavenkatasudheer8@gmail.com.
 
 ---
 
